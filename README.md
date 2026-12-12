@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 Tech Enthusiast, Student & Developer Learning & Exploring the World of Frontend, Backend Software Development, Computer Networks & CyberSecurity.
+~ Tech Enthusiast, Student & Developer Learning & Exploring the World of Software Development, Computer Networks & CyberSecurity.
 
 ## 📊 GitHub Stats
 <p align="center">
